@@ -1,0 +1,854 @@
+cod_mun_ibge;nome;pop
+3100104;Abadia dos Dourados;6345
+3100203;Abaeté;23173
+3100302;Abre Campo;14354
+3100401;Acaiaca;3998
+3100500;Açucena;8926
+3100609;Água Boa;12391
+3100708;Água Comprida;2171
+3100807;Aguanil;4509
+3100906;Águas Formosas;18850
+3101003;Águas Vermelhas;14567
+3101102;Aimorés;26212
+3101201;Aiuruoca;6389
+3101300;Alagoa;2820
+3101409;Albertina;3027
+3101508;Além Paraíba;31159
+3101607;Alfenas;82303
+3101631;Alfredo Vasconcelos;7236
+3101706;Almenara;42019
+3101805;Alpercata;7019
+3101904;Alpinópolis;18673
+3102001;Alterosa;14272
+3102050;Alto Caparaó;6014
+3102100;Alto Rio Doce;10931
+3102209;Alvarenga;3983
+3102308;Alvinópolis;15358
+3102407;Alvorada de Minas;4359
+3102506;Amparo do Serra;4574
+3102605;Andradas;42501
+3102704;Cachoeira de Pajeú;9347
+3102803;Andrelândia;12163
+3102852;Angelândia;7849
+3102902;Antônio Carlos;11350
+3103009;Antônio Dias;9375
+3103108;Antônio Prado de Minas;1552
+3103207;Araçaí;2222
+3103306;Aracitaba;2095
+3103405;Araçuaí;35185
+3103504;Araguari;123432
+3103603;Arantina;2998
+3103702;Araponga;8218
+3103751;Araporã;9069
+3103801;Arapuá;2668
+3103900;Araújos;9634
+3104007;Araxá;118786
+3104106;Arceburgo;9335
+3104205;Arcos;43653
+3104304;Areado;14229
+3104403;Argirita;2715
+3104452;Aricanduva;4820
+3104502;Arinos;17586
+3104601;Astolfo Dutra;14633
+3104700;Ataléia;13936
+3104809;Augusto de Lima;4572
+3104908;Baependi;18782
+3105004;Baldim;7595
+3105103;Bambuí;24203
+3105202;Bandeira;4811
+3105301;Bandeira do Sul;6183
+3105400;Barão de Cocais;32264
+3105509;Barão de Monte Alto;4952
+3105608;Barbacena;129695
+3105707;Barra Longa;5717
+3105905;Barroso;20604
+3106002;Bela Vista de Minas;10427
+3106101;Belmiro Braga;3292
+3106200;Belo Horizonte;2415872
+3106309;Belo Oriente;24546
+3106408;Belo Vale;9012
+3106507;Berilo;9638
+3106606;Bertópolis;4546
+3106655;Berizal;4270
+3106705;Betim;431433
+3106804;Bias Fortes;3367
+3106903;Bicas;14358
+3107000;Biquinhas;2397
+3107109;Boa Esperança;41443
+3107208;Bocaina de Minas;5530
+3107307;Bocaiúva;49797
+3107406;Bom Despacho;54377
+3107505;Bom Jardim de Minas;6988
+3107604;Bom Jesus da Penha;4677
+3107703;Bom Jesus do Amparo;5786
+3107802;Bom Jesus do Galho;14719
+3107901;Bom Repouso;13312
+3108008;Bom Sucesso;17515
+3108107;Bonfim;7710
+3108206;Bonfinópolis de Minas;5600
+3108255;Bonito de Minas;10525
+3108305;Borda da Mata;17837
+3108404;Botelhos;15141
+3108503;Botumirim;5806
+3108552;Brasilândia de Minas;15485
+3108602;Brasília de Minas;33262
+3108701;Brás Pires;4296
+3108800;Braúnas;4445
+3108909;Brazópolis;14491
+3109006;Brumadinho;41090
+3109105;Bueno Brandão;11168
+3109204;Buenópolis;9171
+3109253;Bugre;4159
+3109303;Buritis;24779
+3109402;Buritizeiro;23908
+3109451;Cabeceira Grande;6811
+3109501;Cabo Verde;11269
+3109600;Cachoeira da Prata;3785
+3109709;Cachoeira de Minas;12302
+3109808;Cachoeira Dourada;2337
+3109907;Caetanópolis;11906
+3110004;Caeté;39775
+3110103;Caiana;5484
+3110202;Cajuri;4191
+3110301;Caldas;14628
+3110400;Camacho;2851
+3110509;Camanducaia;27860
+3110608;Cambuí;31066
+3110707;Cambuquira;12551
+3110806;Campanário;2884
+3110905;Campanha;16372
+3111002;Campestre;21155
+3111101;Campina Verde;18188
+3111150;Campo Azul;3806
+3111200;Campo Belo;54027
+3111309;Campo do Meio;11625
+3111408;Campo Florido;8931
+3111507;Campos Altos;13076
+3111606;Campos Gerais;26749
+3111705;Canaã;4839
+3111804;Canápolis;10716
+3111903;Cana Verde;5342
+3112000;Candeias;14211
+3112059;Cantagalo;4029
+3112109;Caparaó;5138
+3112208;Capela Nova;4397
+3112307;Capelinha;41858
+3112406;Capetinga;6627
+3112505;Capim Branco;11210
+3112604;Capinópolis;14872
+3112653;Capitão Andrade;4634
+3112703;Capitão Enéas;14403
+3112802;Capitólio;10991
+3112901;Caputira;9128
+3113008;Caraí;19511
+3113107;Caranaíba;2942
+3113206;Carandaí;24403
+3113305;Carangola;32134
+3113404;Caratinga;90890
+3113503;Carbonita;8603
+3113602;Careaçu;7062
+3113701;Carlos Chagas;18783
+3113800;Carmésia;2693
+3113909;Carmo da Cachoeira;11767
+3114006;Carmo da Mata;11291
+3114105;Carmo de Minas;14125
+3114204;Carmo do Cajuru;24581
+3114303;Carmo do Paranaíba;29885
+3114402;Carmo do Rio Claro;21506
+3114501;Carmópolis de Minas;18561
+3114550;Carneirinho;9633
+3114600;Carrancas;4161
+3114709;Carvalhópolis;3419
+3114808;Carvalhos;4503
+3114907;Casa Grande;2260
+3115003;Cascalho Rico;2751
+3115102;Cássia;17491
+3115201;Conceição da Barra de Minas;3576
+3115300;Cataguases;67732
+3115359;Catas Altas;5706
+3115409;Catas Altas da Noruega;3124
+3115458;Catuji;7248
+3115474;Catuti;4788
+3115508;Caxambu;21412
+3115607;Cedro do Abaeté;1084
+3115706;Central de Minas;6213
+3115805;Centralina;10447
+3115904;Chácara;3194
+3116001;Chalé;6289
+3116100;Chapada do Norte;9763
+3116159;Chapada Gaúcha;12904
+3116209;Chiador;2868
+3116308;Cipotânea;5549
+3116407;Claraval;4786
+3116506;Claro dos Poções;7230
+3116605;Cláudio;31936
+3116704;Coimbra;7293
+3116803;Coluna;8206
+3116902;Comendador Gomes;2804
+3117009;Comercinho;6540
+3117108;Conceição da Aparecida;10705
+3117207;Conceição das Pedras;2840
+3117306;Conceição das Alagoas;30278
+3117405;Conceição de Ipanema;4503
+3117504;Conceição do Mato Dentro;24559
+3117603;Conceição do Pará;5584
+3117702;Conceição do Rio Verde;12765
+3117801;Conceição dos Ouros;11218
+3117836;Cônego Marinho;7433
+3117876;Confins;7758
+3117900;Congonhal;11444
+3118007;Congonhas;55272
+3118106;Congonhas do Norte;4924
+3118205;Conquista;6878
+3118304;Conselheiro Lafaiete;138946
+3118403;Conselheiro Pena;21052
+3118502;Consolação;1569
+3118601;Contagem;651718
+3118700;Coqueiral;9188
+3118809;Coração de Jesus;26138
+3118908;Cordisburgo;7535
+3119005;Cordislândia;3236
+3119104;Corinto;23988
+3119203;Coroaci;11240
+3119302;Coromandel;30114
+3119401;Coronel Fabriciano;108708
+3119500;Coronel Murta;8237
+3119609;Coronel Pacheco;2789
+3119708;Coronel Xavier Chaves;3599
+3119807;Córrego Danta;2956
+3119906;Córrego do Bom Jesus;4462
+3119955;Córrego Fundo;6333
+3120003;Córrego Novo;2900
+3120102;Couto de Magalhães de Minas;4351
+3120151;Crisólita;5256
+3120201;Cristais;12634
+3120300;Cristália;5133
+3120409;Cristiano Otoni;4719
+3120508;Cristina;10643
+3120607;Crucilândia;5674
+3120706;Cruzeiro da Fortaleza;3616
+3120805;Cruzília;15831
+3120839;Cuparaque;3958
+3120870;Curral de Dentro;7662
+3120904;Curvelo;84297
+3121001;Datas;5635
+3121100;Delfim Moreira;8133
+3121209;Delfinópolis;8851
+3121258;Delta;11143
+3121308;Descoberto;5070
+3121407;Desterro de Entre Rios;7941
+3121506;Desterro do Melo;3060
+3121605;Diamantina;49493
+3121704;Diogo de Vasconcelos;3581
+3121803;Dionísio;6689
+3121902;Divinésia;4481
+3122009;Divino;21428
+3122108;Divino das Laranjeiras;4147
+3122207;Divinolândia de Minas;6583
+3122306;Divinópolis;243583
+3122355;Divisa Alegre;6541
+3122405;Divisa Nova;6002
+3122454;Divisópolis;10659
+3122470;Dom Bosco;3763
+3122504;Dom Cavati;4967
+3122603;Dom Joaquim;5074
+3122702;Dom Silvério;5355
+3122801;Dom Viçoso;3184
+3122900;Dona Euzébia;6250
+3123007;Dores de Campos;10359
+3123106;Dores de Guanhães;5114
+3123205;Dores do Indaiá;12730
+3123304;Dores do Turvo;5192
+3123403;Doresópolis;1498
+3123502;Douradoquara;1869
+3123528;Durandé;8065
+3123601;Elói Mendes;27429
+3123700;Engenheiro Caldas;14501
+3123809;Engenheiro Navarro;6373
+3123858;Entre Folhas;5295
+3123908;Entre Rios de Minas;15157
+3124005;Ervália;21091
+3124104;Esmeraldas;93103
+3124203;Espera Feliz;24844
+3124302;Espinosa;31375
+3124401;Espírito Santo do Dourado;7132
+3124500;Estiva;11880
+3124609;Estrela Dalva;2189
+3124708;Estrela do Indaiá;2711
+3124807;Estrela do Sul;6897
+3124906;Eugenópolis;11096
+3125002;Ewbank da Câmara;3986
+3125101;Extrema;59336
+3125200;Fama;2676
+3125309;Faria Lemos;3230
+3125408;Felício dos Santos;5251
+3125507;São Gonçalo do Rio Preto;3099
+3125606;Felisburgo;6575
+3125705;Felixlândia;14280
+3125804;Fernandes Tourinho;2814
+3125903;Ferros;9603
+3125952;Fervedouro;10705
+3126000;Florestal;8469
+3126109;Formiga;70897
+3126208;Formoso;8095
+3126307;Fortaleza de Minas;3453
+3126406;Fortuna de Minas;3230
+3126505;Francisco Badaró;7053
+3126604;Francisco Dumont;4547
+3126703;Francisco Sá;23753
+3126752;Franciscópolis;5023
+3126802;Frei Gaspar;5731
+3126901;Frei Inocêncio;8301
+3126950;Frei Lagonegro;3481
+3127008;Fronteira;14946
+3127057;Fronteira dos Vales;4389
+3127073;Fruta de Leite;4538
+3127107;Frutal;61275
+3127206;Funilândia;4934
+3127305;Galiléia;6244
+3127339;Gameleiras;4847
+3127354;Glaucilândia;2991
+3127370;Goiabeira;2859
+3127388;Goianá;4214
+3127404;Gonçalves;4922
+3127503;Gonzaga;5235
+3127602;Gouveia;11536
+3127701;Governador Valadares;266561
+3127800;Grão Mogol;14037
+3127909;Grupiara;1428
+3128006;Guanhães;33517
+3128105;Guapé;14076
+3128204;Guaraciaba;9901
+3128253;Guaraciama;5224
+3128303;Guaranésia;19646
+3128402;Guarani;7731
+3128501;Guarará;3091
+3128600;Guarda-Mor;6687
+3128709;Guaxupé;52744
+3128808;Guidoval;7285
+3128907;Guimarânia;8880
+3129004;Guiricema;7803
+3129103;Gurinhatã;5154
+3129202;Heliodora;6278
+3129301;Iapu;12583
+3129400;Ibertioga;5346
+3129509;Ibiá;22554
+3129608;Ibiaí;6172
+3129657;Ibiracatu;5113
+3129707;Ibiraci;10996
+3129806;Ibirité;179582
+3129905;Ibitiúra de Minas;3440
+3130002;Ibituruna;2733
+3130051;Icaraí de Minas;10914
+3130101;Igarapé;49120
+3130200;Igaratinga;11345
+3130309;Iguatama;6782
+3130408;Ijaci;7358
+3130507;Ilicínea;13248
+3130556;Imbé de Minas;7244
+3130606;Inconfidentes;7537
+3130655;Indaiabira;6328
+3130705;Indianópolis;6311
+3130804;Ingaí;2632
+3130903;Inhapim;22925
+3131000;Inhaúma;6465
+3131109;Inimutaba;7615
+3131158;Ipaba;17587
+3131208;Ipanema;20181
+3131307;Ipatinga;235311
+3131406;Ipiaçu;3807
+3131505;Ipuiúna;9283
+3131604;Iraí de Minas;7467
+3131703;Itabira;118053
+3131802;Itabirinha;10548
+3131901;Itabirito;56369
+3132008;Itacambira;4227
+3132107;Itacarambi;17502
+3132206;Itaguara;14415
+3132305;Itaipé;10482
+3132404;Itajubá;96855
+3132503;Itamarandiba;34210
+3132602;Itamarati de Minas;3710
+3132701;Itambacuri;21210
+3132800;Itambé do Mato Dentro;2168
+3132909;Itamogi;11092
+3133006;Itamonte;15245
+3133105;Itanhandu;15751
+3133204;Itanhomi;11264
+3133303;Itaobim;19263
+3133402;Itapagipe;14014
+3133501;Itapecerica;21456
+3133600;Itapeva;13561
+3133709;Itatiaiuçu;13779
+3133758;Itaú de Minas;14634
+3133808;Itaúna;103272
+3133907;Itaverava;5747
+3134004;Itinga;13954
+3134103;Itueta;6234
+3134202;Ituiutaba;106775
+3134301;Itumirim;6876
+3134400;Iturama;40259
+3134509;Itutinga;4366
+3134608;Jaboticatubas;21407
+3134707;Jacinto;11115
+3134806;Jacuí;7668
+3134905;Jacutinga;26888
+3135001;Jaguaraçu;3181
+3135050;Jaíba;39639
+3135076;Jampruca;4266
+3135100;Janaúba;73555
+3135209;Januária;67123
+3135308;Japaraíba;4706
+3135357;Japonvar;8385
+3135407;Jeceaba;6476
+3135456;Jenipapo de Minas;6072
+3135506;Jequeri;12636
+3135605;Jequitaí;6379
+3135704;Jequitibá;6142
+3135803;Jequitinhonha;24516
+3135902;Jesuânia;5320
+3136009;Joaíma;14035
+3136108;Joanésia;4246
+3136207;João Monlevade;83791
+3136306;João Pinheiro;48725
+3136405;Joaquim Felício;3868
+3136504;Jordânia;10541
+3136520;José Gonçalves de Minas;3963
+3136553;José Raydan;4349
+3136579;Josenópolis;3557
+3136603;Nova União;6107
+3136652;Juatuba;33249
+3136702;Juiz de Fora;567730
+3136801;Juramento;3798
+3136900;Juruaia;11652
+3136959;Juvenília;5937
+3137007;Ladainha;14263
+3137106;Lagamar;6622
+3137205;Lagoa da Prata;53927
+3137304;Lagoa dos Patos;3237
+3137403;Lagoa Dourada;13152
+3137502;Lagoa Formosa;19614
+3137536;Lagoa Grande;9235
+3137601;Lagoa Santa;81299
+3137700;Lajinha;21502
+3137809;Lambari;21010
+3137908;Lamim;3213
+3138005;Laranjal;6018
+3138104;Lassance;7398
+3138203;Lavras;110682
+3138302;Leandro Ferreira;3272
+3138351;Leme do Prado;4364
+3138401;Leopoldina;52739
+3138500;Liberdade;4744
+3138609;Lima Duarte;17782
+3138625;Limeira do Oeste;9191
+3138658;Lontra;8963
+3138674;Luisburgo;7239
+3138682;Luislândia;6323
+3138708;Luminárias;5744
+3138807;Luz;18336
+3138906;Machacalis;6556
+3139003;Machado;38809
+3139102;Madre de Deus de Minas;5360
+3139201;Malacacheta;17691
+3139250;Mamonas;6082
+3139300;Manga;19148
+3139409;Manhuaçu;97328
+3139508;Manhumirim;20939
+3139607;Mantena;27350
+3139706;Maravilhas;7532
+3139805;Mar de Espanha;13180
+3139904;Maria da Fé;14567
+3140001;Mariana;64506
+3140100;Marilac;4323
+3140159;Mário Campos;16705
+3140209;Maripá de Minas;3567
+3140308;Marliéria;4796
+3140407;Marmelópolis;3314
+3140506;Martinho Campos;14546
+3140530;Martins Soares;8797
+3140555;Mata Verde;9532
+3140605;Materlândia;3949
+3140704;Mateus Leme;40814
+3140803;Matias Barbosa;14547
+3140852;Matias Cardoso;8922
+3140902;Matipó;19115
+3141009;Mato Verde;12210
+3141108;Matozinhos;39529
+3141207;Matutina;3912
+3141306;Medeiros;4068
+3141405;Medina;20455
+3141504;Mendes Pimentel;5614
+3141603;Mercês;10615
+3141702;Mesquita;4984
+3141801;Minas Novas;23843
+3141900;Minduri;3811
+3142007;Mirabela;14071
+3142106;Miradouro;8961
+3142205;Miraí;13921
+3142254;Miravânia;3982
+3142304;Moeda;5314
+3142403;Moema;7812
+3142502;Monjolos;2187
+3142601;Monsenhor Paulo;8565
+3142700;Montalvânia;14068
+3142809;Monte Alegre de Minas;20708
+3142908;Monte Azul;20497
+3143005;Monte Belo;13347
+3143104;Monte Carmelo;49500
+3143153;Monte Formoso;4437
+3143203;Monte Santo de Minas;21294
+3143302;Montes Claros;437601
+3143401;Monte Sião;25107
+3143450;Montezuma;6951
+3143500;Morada Nova de Minas;9414
+3143609;Morro da Garça;2426
+3143708;Morro do Pilar;3161
+3143807;Munhoz;7930
+3143906;Muriaé;108447
+3144003;Mutum;28749
+3144102;Muzambinho;22620
+3144201;Nacip Raydan;2400
+3144300;Nanuque;35263
+3144359;Naque;6443
+3144375;Natalândia;3642
+3144409;Natércia;4805
+3144508;Nazareno;8407
+3144607;Nepomuceno;25757
+3144656;Ninheira;10965
+3144672;Nova Belém;3126
+3144706;Nova Era;17813
+3144805;Nova Lima;120959
+3144904;Nova Módica;3726
+3145000;Nova Ponte;15220
+3145059;Nova Porteirinha;6746
+3145109;Nova Resende;16919
+3145208;Nova Serrana;114791
+3145307;Novo Cruzeiro;27268
+3145356;Novo Oriente de Minas;10503
+3145372;Novorizonte;4612
+3145406;Olaria;1986
+3145455;Olhos-d'Água;5530
+3145505;Olímpio Noronha;2618
+3145604;Oliveira;40576
+3145703;Oliveira Fortes;2058
+3145802;Onça de Pitangui;3024
+3145851;Oratórios;5102
+3145877;Orizânia;8828
+3145901;Ouro Branco;40638
+3146008;Ouro Fino;33285
+3146107;Ouro Preto;77914
+3146206;Ouro Verde de Minas;5847
+3146255;Padre Carvalho;5045
+3146305;Padre Paraíso;17463
+3146404;Paineiras;4253
+3146503;Pains;8353
+3146552;Pai Pedro;5616
+3146602;Paiva;1495
+3146701;Palma;5699
+3146750;Palmópolis;6342
+3146909;Papagaios;14202
+3147006;Paracatu;99005
+3147105;Pará de Minas;102844
+3147204;Paraguaçu;22452
+3147303;Paraisópolis;21076
+3147402;Paraopeba;24899
+3147501;Passabém;1609
+3147600;Passa Quatro;15847
+3147709;Passa Tempo;8716
+3147808;Passa Vinte;2311
+3147907;Passos;116951
+3147956;Patis;4825
+3148004;Patos de Minas;169173
+3148103;Patrocínio;94357
+3148202;Patrocínio do Muriaé;5754
+3148301;Paula Cândido;8757
+3148400;Paulistas;4402
+3148509;Pavão;8143
+3148608;Peçanha;17863
+3148707;Pedra Azul;25045
+3148756;Pedra Bonita;7599
+3148806;Pedra do Anta;3366
+3148905;Pedra do Indaiá;4247
+3149002;Pedra Dourada;2916
+3149101;Pedralva;10891
+3149150;Pedras de Maria da Cruz;10601
+3149200;Pedrinópolis;3398
+3149309;Pedro Leopoldo;65174
+3149408;Pedro Teixeira;1857
+3149507;Pequeri;3461
+3149606;Pequi;4265
+3149705;Perdigão;13118
+3149804;Perdizes;17992
+3149903;Perdões;22075
+3149952;Periquito;6624
+3150000;Pescador;3559
+3150109;Piau;2854
+3150158;Piedade de Caratinga;8966
+3150208;Piedade de Ponte Nova;4054
+3150307;Piedade do Rio Grande;4694
+3150406;Piedade dos Gerais;5199
+3150505;Pimenta;8817
+3150539;Pingo-d'Água;4864
+3150570;Pintópolis;7228
+3150604;Piracema;6905
+3150703;Pirajuba;5814
+3150802;Piranga;17358
+3150901;Piranguçu;6320
+3151008;Piranguinho;9518
+3151107;Pirapetinga;11454
+3151206;Pirapora;57713
+3151305;Piraúba;12006
+3151404;Pitangui;27834
+3151503;Piumhi;38007
+3151602;Planura;11533
+3151701;Poço Fundo;16824
+3151800;Poços de Caldas;172339
+3151909;Pocrane;8438
+3152006;Pompéu;32441
+3152105;Ponte Nova;59638
+3152131;Ponto Chique;3797
+3152170;Ponto dos Volantes;11059
+3152204;Porteirinha;38692
+3152303;Porto Firme;10840
+3152402;Poté;13649
+3152501;Pouso Alegre;162133
+3152600;Pouso Alto;6779
+3152709;Prados;9369
+3152808;Prata;29745
+3152907;Pratápolis;8534
+3153004;Pratinha;3691
+3153103;Presidente Bernardes;4847
+3153202;Presidente Juscelino;3471
+3153301;Presidente Kubitschek;3162
+3153400;Presidente Olegário;19192
+3153509;Alto Jequitibá;8606
+3153608;Prudente de Morais;12052
+3153707;Quartel Geral;3232
+3153806;Queluzito;1796
+3153905;Raposos;16796
+3154002;Raul Soares;23874
+3154101;Recreio;11383
+3154150;Reduto;8246
+3154200;Resende Costa;11544
+3154309;Resplendor;17629
+3154408;Ressaquinha;4640
+3154457;Riachinho;6830
+3154507;Riacho dos Machados;8858
+3154606;Ribeirão das Neves;346971
+3154705;Ribeirão Vermelho;4217
+3154804;Rio Acima;10698
+3154903;Rio Casca;12851
+3155009;Rio Doce;2545
+3155108;Rio do Prado;4649
+3155207;Rio Espera;5447
+3155306;Rio Manso;5746
+3155405;Rio Novo;8683
+3155504;Rio Paranaíba;15297
+3155603;Rio Pardo de Minas;29103
+3155702;Rio Piracicaba;15036
+3155801;Rio Pomba;17885
+3155900;Rio Preto;5235
+3156007;Rio Vermelho;12770
+3156106;Ritápolis;5122
+3156205;Rochedo de Minas;2374
+3156304;Rodeiro;9168
+3156403;Romaria;3430
+3156452;Rosário da Limeira;4926
+3156502;Rubelita;5460
+3156601;Rubim;10602
+3156700;Sabará;134576
+3156809;Sabinópolis;14309
+3156908;Sacramento;28076
+3157005;Salinas;41736
+3157104;Salto da Divisa;6126
+3157203;Santa Bárbara;31916
+3157252;Santa Bárbara do Leste;8785
+3157278;Santa Bárbara do Monte Verde;3218
+3157302;Santa Bárbara do Tugúrio;4245
+3157336;Santa Cruz de Minas;8339
+3157377;Santa Cruz de Salinas;3919
+3157401;Santa Cruz do Escalvado;4728
+3157500;Santa Efigênia de Minas;4038
+3157609;Santa Fé de Minas;3528
+3157658;Santa Helena de Minas;6056
+3157708;Santa Juliana;16820
+3157807;Santa Luzia;230382
+3157906;Santa Margarida;16989
+3158003;Santa Maria de Itabira;10718
+3158102;Santa Maria do Salto;4777
+3158201;Santa Maria do Suaçuí;12817
+3158300;Santana da Vargem;6756
+3158409;Santana de Cataguases;3548
+3158508;Santana de Pirapama;7030
+3158607;Santana do Deserto;3815
+3158706;Santana do Garambéu;2171
+3158805;Santana do Jacaré;4246
+3158904;Santana do Manhuaçu;9264
+3158953;Santana do Paraíso;49025
+3159001;Santana do Riacho;5654
+3159100;Santana dos Montes;3490
+3159209;Santa Rita de Caldas;8561
+3159308;Santa Rita de Jacutinga;4826
+3159357;Santa Rita de Minas;6969
+3159407;Santa Rita de Ibitipoca;3331
+3159506;Santa Rita do Itueto;5984
+3159605;Santa Rita do Sapucaí;42517
+3159704;Santa Rosa da Serra;3487
+3159803;Santa Vitória;21914
+3159902;Santo Antônio do Amparo;17657
+3160009;Santo Antônio do Aventureiro;3896
+3160108;Santo Antônio do Grama;4352
+3160207;Santo Antônio do Itambé;3969
+3160306;Santo Antônio do Jacinto;10324
+3160405;Santo Antônio do Monte;28456
+3160454;Santo Antônio do Retiro;6729
+3160504;Santo Antônio do Rio Abaixo;1856
+3160603;Santo Hipólito;2692
+3160702;Santos Dumont;43218
+3160801;São Bento Abade;4846
+3160900;São Brás do Suaçuí;4161
+3160959;São Domingos das Dores;5793
+3161007;São Domingos do Prata;17783
+3161056;São Félix de Minas;3244
+3161106;São Francisco;54223
+3161205;São Francisco de Paula;6281
+3161304;São Francisco de Sales;5858
+3161403;São Francisco do Glória;4848
+3161502;São Geraldo;10524
+3161601;São Geraldo da Piedade;3200
+3161650;São Geraldo do Baixio;3158
+3161700;São Gonçalo do Abaeté;7515
+3161809;São Gonçalo do Pará;12275
+3161908;São Gonçalo do Rio Abaixo;12475
+3162005;São Gonçalo do Sapucaí;24497
+3162104;São Gotardo;43851
+3162203;São João Batista do Glória;7959
+3162252;São João da Lagoa;4962
+3162302;São João da Mata;3012
+3162401;São João da Ponte;24197
+3162450;São João das Missões;13547
+3162500;São João del Rei;94468
+3162559;São João do Manhuaçu;11676
+3162575;São João do Manteninha;5479
+3162609;São João do Oriente;7099
+3162658;São João do Pacuí;4050
+3162708;São João do Paraíso;24706
+3162807;São João Evangelista;15613
+3162906;São João Nepomuceno;26529
+3162922;São Joaquim de Bicas;37017
+3162948;São José da Barra;8145
+3162955;São José da Lapa;28087
+3163003;São José da Safira;3849
+3163102;São José da Varginha;4698
+3163201;São José do Alegre;4252
+3163300;São José do Divino;3482
+3163409;São José do Goiabal;5482
+3163508;São José do Jacuri;6282
+3163607;São José do Mantimento;2844
+3163706;São Lourenço;46868
+3163805;São Miguel do Anta;6410
+3163904;São Pedro da União;4973
+3164001;São Pedro dos Ferros;7132
+3164100;São Pedro do Suaçuí;5143
+3164209;São Romão;10562
+3164308;São Roque de Minas;7370
+3164407;São Sebastião da Bela Vista;6778
+3164431;São Sebastião da Vargem Alegre;3239
+3164472;São Sebastião do Anta;6415
+3164506;São Sebastião do Maranhão;10218
+3164605;São Sebastião do Oeste;9527
+3164704;São Sebastião do Paraíso;75179
+3164803;São Sebastião do Rio Preto;1229
+3164902;São Sebastião do Rio Verde;2385
+3165008;São Tiago;11559
+3165107;São Tomás de Aquino;6837
+3165206;São Tomé das Letras;7107
+3165305;São Vicente de Minas;6928
+3165404;Sapucaí-Mirim;6469
+3165503;Sardoá;5140
+3165537;Sarzedo;39974
+3165552;Setubinha;9985
+3165560;Sem-Peixe;2420
+3165578;Senador Amaral;6517
+3165602;Senador Cortes;2335
+3165701;Senador Firmino;7977
+3165800;Senador José Bento;2149
+3165909;Senador Modestino Gonçalves;4006
+3166006;Senhora de Oliveira;5577
+3166105;Senhora do Porto;3066
+3166204;Senhora dos Remédios;10657
+3166303;Sericita;7552
+3166402;Seritinga;1866
+3166501;Serra Azul de Minas;3808
+3166600;Serra da Saudade;856
+3166709;Serra dos Aimorés;6859
+3166808;Serra do Salitre;12286
+3166907;Serrania;7811
+3166956;Serranópolis de Minas;4497
+3167004;Serranos;2036
+3167103;Serro;22624
+3167202;Sete Lagoas;238909
+3167301;Silveirânia;2399
+3167400;Silvianópolis;6348
+3167509;Simão Pereira;3084
+3167608;Simonésia;20431
+3167707;Sobrália;5140
+3167806;Soledade de Minas;5733
+3167905;Tabuleiro;4097
+3168002;Taiobeiras;34537
+3168051;Taparuba;3508
+3168101;Tapira;4215
+3168200;Tapiraí;1698
+3168309;Taquaraçu de Minas;4394
+3168408;Tarumirim;15104
+3168507;Teixeiras;12691
+3168606;Teófilo Otoni;142851
+3168705;Timóteo;84172
+3168804;Tiradentes;8056
+3168903;Tiros;8231
+3169000;Tocantins;16603
+3169059;Tocos do Moji;3894
+3169109;Toledo;7625
+3169208;Tombos;8653
+3169307;Três Corações;78291
+3169356;Três Marias;29985
+3169406;Três Pontas;57209
+3169505;Tumiritinga;5955
+3169604;Tupaciguara;26583
+3169703;Turmalina;20769
+3169802;Turvolândia;5097
+3169901;Ubá;107423
+3170008;Ubaí;11985
+3170057;Ubaporanga;13485
+3170107;Uberaba;356781
+3170206;Uberlândia;761835
+3170305;Umburatiba;2742
+3170404;Unaí;91320
+3170438;União de Minas;3818
+3170479;Uruana de Minas;3365
+3170503;Urucânia;10899
+3170529;Urucuia;18515
+3170578;Vargem Alegre;5800
+3170602;Vargem Bonita;2207
+3170651;Vargem Grande do Rio Pardo;4724
+3170701;Varginha;143676
+3170750;Varjão de Minas;7305
+3170800;Várzea da Palma;34555
+3170909;Varzelândia;19210
+3171006;Vazante;20459
+3171030;Verdelândia;7737
+3171071;Veredinha;5240
+3171105;Veríssimo;3478
+3171154;Vermelho Novo;5048
+3171204;Vespasiano;138583
+3171303;Viçosa;79517
+3171402;Vieiras;3781
+3171501;Mathias Lobato;3053
+3171600;Virgem da Lapa;11774
+3171709;Virgínia;9164
+3171808;Virginópolis;10511
+3171907;Virgolândia;4471
+3172004;Visconde do Rio Branco;40711
+3172103;Volta Grande;4441
+3172202;Wenceslau Braz;2377
