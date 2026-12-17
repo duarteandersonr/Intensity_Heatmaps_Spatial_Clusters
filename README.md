@@ -2,7 +2,7 @@
 
 Official **R** implementation and simulation workflows accompanying the paper:
 
-> **Moura, F. R., Duczmal, L. H., Quinino, R. C., Duarte, A. R., & Martins, H. S. R. (2026).** *Intensity Heatmaps for the Delineation of Irregular Spatial Clusters.* Journal of Statistical Computation and Simulation (forthcoming).
+> **Moura, F. R., Duczmal, L. H., Quinino, R. C., Martins, H. S. R., & Duarte, A. R. (2026).** *Intensity Heatmaps for the Delineation of Irregular Spatial Clusters.* Journal of Statistical Computation and Simulation (forthcoming).
 
 ## Overview
 
